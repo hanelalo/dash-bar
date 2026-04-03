@@ -1,0 +1,18 @@
+# macOS Build output
+*.app/
+*.dmg
+
+# Build temp files
+*.iconset/
+*.icns
+dmg_tmp/
+
+# OS specific
+.DS_Store
+
+# Xcode (just in case it's used later)
+build/
+*.xcodeproj
+*.xcworkspace
+xcuserdata/
+DerivedData/
