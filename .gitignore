@@ -3,8 +3,6 @@
 *.dmg
 
 # Build temp files
-*.iconset/
-*.icns
 dmg_tmp/
 
 # OS specific
